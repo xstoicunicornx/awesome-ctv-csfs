@@ -37,6 +37,7 @@ A collection of interesting projects utilizing covenants, particularly focusing 
 | Ark | [Site](https://arkdev.info/),<br>[Thread](https://delvingbitcoin.org/t/evolving-the-ark-protocol-using-ctv-and-csfs/1602), | Layer 2 protocol | Prototype | ✓ | ✓ | | | |
 | BitVM | [Thread](https://delvingbitcoin.org/t/how-ctv-csfs-improves-bitvm-bridges/1591) | Trust-minimized Bitcoin interoperability | Prototype | ✓ | ✓ | | ✓ | |
 | Simple CTV | [Code](https://github.com/stutxo/simple_ctv),<br>[Optech](https://bitcoinops.org/en/topics/ephemeral-anchors/) | CTV + Pay To Anchor example | Prototype | ✓ | | | | |
+| Doko | [Proof-of-Concept](https://github.com/AbdelStark/doko) | Simple vault, Hybrid vault, Nostr vault, Prediction market | Prototype | ✓ | ✓ | | | |
 
 ## Tools
 
